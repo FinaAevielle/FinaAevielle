@@ -1,44 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Aevielle — A Little Chapel of Stars</title>
-  <desc id="desc">A soft ivory and powder blue chapel-inspired banner with stained-glass arches, delicate stars, and warm gold accents.</desc>
+  <title id="title">Aevielle — The Developer's Sanctuary</title>
+  <desc id="desc">A moonlit midnight-blue sanctuary with a distant chapel, soft icy-blue light, and delicate stars.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fbfaf6"/>
-      <stop offset=".55" stop-color="#e5f0f2"/>
-      <stop offset="1" stop-color="#c8dfe5"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1929"/>
+      <stop offset=".58" stop-color="#1c3048"/>
+      <stop offset="1" stop-color="#344f68"/>
     </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f9f8f1"/>
-      <stop offset="1" stop-color="#a9cbd9"/>
+    <linearGradient id="moonlight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4edf2" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#9dbed0" stop-opacity=".12"/>
     </linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8edf5"/>
+      <stop offset="1" stop-color="#789db7"/>
+    </linearGradient>
+    <filter id="softGlow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1200" height="360" rx="30" fill="url(#bg)"/>
-  <circle cx="1000" cy="90" r="170" fill="#fff" opacity=".24"/>
-  <g opacity=".65" stroke="#c9ad76" stroke-width="2" fill="none">
-    <path d="M810 360V150a150 150 0 0 1 300 0v210"/>
-    <path d="M845 360V160a115 115 0 0 1 230 0v200"/>
-    <path d="M880 360V170a80 80 0 0 1 160 0v190"/>
-    <path d="M960 90v270M810 210h300"/>
+  <rect width="1200" height="360" rx="28" fill="url(#sky)"/>
+  <circle cx="930" cy="125" r="170" fill="#9dbed0" opacity=".07"/>
+  <circle cx="1000" cy="86" r="53" fill="#e4edf2" opacity=".92"/>
+  <circle cx="1023" cy="67" r="51" fill="#1c3048"/>
+  <g fill="#dceaf1" opacity=".82">
+    <circle cx="755" cy="54" r="2.5"/><circle cx="835" cy="112" r="2"/><circle cx="1120" cy="55" r="2.5"/>
+    <circle cx="1150" cy="190" r="2"/><circle cx="715" cy="245" r="2.5"/><circle cx="920" cy="275" r="2"/>
+    <circle cx="1080" cy="300" r="2.5"/><circle cx="650" cy="145" r="1.8"/><circle cx="790" cy="315" r="1.8"/>
   </g>
-  <path d="M880 360V170a80 80 0 0 1 160 0v190Z" fill="url(#glass)" opacity=".72"/>
-  <g fill="#fff" opacity=".9">
-    <circle cx="900" cy="95" r="4"/><circle cx="1090" cy="70" r="3"/><circle cx="760" cy="250" r="3"/>
-    <circle cx="1125" cy="255" r="4"/><circle cx="690" cy="90" r="2.5"/><circle cx="1010" cy="300" r="3"/>
+  <g fill="#c9b991" filter="url(#softGlow)">
+    <path d="M800 75l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+    <path d="M1130 135l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    <path d="M700 295l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
   </g>
-  <g fill="#c9ad76" filter="url(#glow)">
-    <path d="M740 55l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
-    <path d="M1120 150l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/>
-    <path d="M825 275l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+  <path d="M700 360V250l70-45 70 45v110Z" fill="#0a1422" opacity=".55"/>
+  <path d="M790 360V225l88-70 88 70v135Z" fill="#0b1726"/>
+  <path d="M770 230l108-90 108 90h-30l-78-64-78 64Z" fill="#263d58"/>
+  <path d="M862 140V105l16-22 16 22v35" fill="#263d58"/>
+  <path d="M871 106h14v-23h-14z" fill="#263d58"/>
+  <path d="M844 360V263a34 34 0 0 1 68 0v97Z" fill="url(#window)" opacity=".9"/>
+  <path d="M878 230v130M844 280h68" stroke="#263d58" stroke-width="5" opacity=".7"/>
+  <path d="M740 360h400" stroke="#9dbed0" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M0 315Q230 280 450 320T760 315" fill="none" stroke="#9dbed0" stroke-opacity=".12" stroke-width="2"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="92" y="102" font-size="17" letter-spacing="6" fill="#9dbed0">A QUIET CORNER OF THE INTERNET</text>
+    <text x="86" y="198" font-size="82" fill="#e4edf2">Aevielle</text>
+    <text x="94" y="239" font-size="21" letter-spacing="1.2" fill="#b8d6e6">code · games · little dreams</text>
   </g>
-  <g fill="#536c79" font-family="Georgia, 'Times New Roman', serif">
-    <text x="90" y="125" font-size="19" letter-spacing="7" fill="#789aaa">A LITTLE CHAPEL OF STARS</text>
-    <text x="84" y="218" font-size="82">Aevielle</text>
-    <text x="92" y="260" font-size="22" fill="#668da2">♡ code · games · little dreams ♡</text>
-  </g>
-  <path d="M92 286h430" stroke="#c9ad76" stroke-width="2" opacity=".8"/>
-  <g fill="#789aaa" opacity=".8">
-    <path d="M550 120l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
-    <path d="M630 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
-  </g>
+  <path d="M94 270h410" stroke="#c9b991" stroke-width="1.5" opacity=".8"/>
+  <text x="94" y="303" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="2" fill="#9dbed0">✧ KEEP LEARNING · KEEP CREATING · STAY KIND ✧</text>
 </svg>

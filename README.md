@@ -72,9 +72,9 @@ A few personal projects, each with its own small purpose.
 
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=FinaAevielle&bg=101D30&text=E4EDF2&title_color=B8D6E6&icon_color=789DB7&border_color=263D58&border_radius=12" width="49%" alt="Aevielle's GitHub statistics"/>
+<img src="https://github-stats-extended.vercel.app/api?username=FinaAevielle&show_icons=true&bg_color=101D30&title_color=B8D6E6&text_color=E4EDF2&icon_color=789DB7&border_color=263D58&border_radius=12" width="49%" alt="Aevielle's GitHub statistics"/>
 
-<img src="https://ghstats.dev/api/langs?username=FinaAevielle&layout=bar&max_langs=6&bg=101D30&text=E4EDF2&title_color=B8D6E6&border_color=263D58&border_radius=12" width="49%" alt="Aevielle's most used programming languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=FinaAevielle&layout=compact&langs_count=6&bg_color=101D30&title_color=B8D6E6&text_color=E4EDF2&border_color=263D58&border_radius=12" width="49%" alt="Aevielle's most used programming languages"/>
 
 </div>
 
